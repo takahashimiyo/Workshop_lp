@@ -258,6 +258,10 @@ nav a:hover { text-decoration: underline; text-underline-offset: .22em; }
 .fact--venue dd { font-size: 6.1rem; white-space: nowrap; }
 .fact-venue-name { font-size: calc(1em + 5px); }
 .fact--venue dd small { font-size: .79em; white-space: nowrap; }
+@media (min-width: 900px) {
+  .fact--venue dd { position: relative; top: 4px; }
+  .fact--venue dd small { position: relative; top: 2px; }
+}
 .fact--wide { grid-column: span 2; position: relative; padding-right: 52%; }
 .fact--wide dd > span {
   position: absolute;
