@@ -239,16 +239,24 @@ nav a:hover { text-decoration: underline; text-underline-offset: .22em; }
 .workshop-facts {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 7rem 11rem;
+  gap: 11rem;
   width: 410rem;
   margin: 14rem auto 0;
   text-align: left;
 }
 .fact { min-height: 31rem; padding: 4.5rem 6.5rem; border: .5rem solid #e7d4ce; border-radius: 2.5rem; background: #fff; color: #24231f; }
-.fact dt { margin-bottom: 1rem; font-size: 5rem; color: #615a53; }
+.fact dt { margin-bottom: 1rem; font-size: 5rem; color: var(--red); }
 .fact dd { font-size: 6.8rem; font-weight: 700; line-height: 1.35; }
+.fact-value { font-size: calc(1em + 10px); }
+.fact-value--price { margin-right: 5px; }
+.fact-currency { margin-right: 2px; color: #24231f; font-size: calc(1em - 12px); }
+.fact-value--duration { position: relative; top: 1px; margin-inline: 5px; font-size: calc(1em + 11px); }
+.fact-unit { font-size: calc(1em - 2px); }
+.fact-days { font-size: calc(1em + 5px); }
+.fact-days, .fact-venue-name { position: relative; top: 3px; }
 .fact small { font-size: .88em; }
 .fact--venue dd { font-size: 6.1rem; white-space: nowrap; }
+.fact-venue-name { font-size: calc(1em + 5px); }
 .fact--venue dd small { font-size: .79em; white-space: nowrap; }
 .fact--wide { grid-column: span 2; position: relative; padding-right: 52%; }
 .fact--wide dd > span {
